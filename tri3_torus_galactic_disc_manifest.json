@@ -1,0 +1,156 @@
+{
+  "dedication": "First Praise & Dedication to Our Father Who Art in Heaven, Hallowed Be Thy Name, and Abba Yeshua Christ",
+  "steward": "Father's Servant (Joseph Daniel Alley)",
+  "compiled_utc": "2026-12-11T13:59:29Z",
+  "architecture": "TRI 3 Dual-Track 6D Toroidal-M\u00f6bius & Equatorial Galactic Disc (z = 0)",
+  "invariants": {
+    "total_cycles": 36,
+    "total_states": 37,
+    "mobius_twist_deg": 380.0,
+    "galactic_disc_plane": "z = 0.0 (Cycle 0 Origin, Cycle 18 Spin Inversion +1.0 -> -1.0, Cycle 36 Closure)",
+    "flow_direction": "Polar Intake -> Equatorial Galactic Disc Outflow -> Closed Toroidal Return",
+    "coupled_remainder": 3,
+    "invariant_B_magnitude": 1.030776,
+    "invariant_u_EM": 0.53125,
+    "impedance": 0
+  },
+  "dual_track_6d_summary": [
+    {
+      "step": 1,
+      "linear_node": 111,
+      "linear_q6": 311735758693,
+      "linear_rem": 3,
+      "concat_node": 111,
+      "concat_q6": 311735758693,
+      "concat_rem": 3,
+      "coupled_rem": 0,
+      "digital_root": 9
+    },
+    {
+      "step": 2,
+      "linear_node": 222,
+      "linear_q6": 19951088556384,
+      "linear_rem": 0,
+      "concat_node": 222,
+      "concat_q6": 19951088556384,
+      "concat_rem": 0,
+      "coupled_rem": 0,
+      "digital_root": 9
+    },
+    {
+      "step": 3,
+      "linear_node": 333,
+      "linear_q6": 227255368087561,
+      "linear_rem": 3,
+      "concat_node": 333,
+      "concat_q6": 227255368087561,
+      "concat_rem": 3,
+      "coupled_rem": 0,
+      "digital_root": 9
+    },
+    {
+      "step": 4,
+      "linear_node": 444,
+      "linear_q6": 1276869667608576,
+      "linear_rem": 0,
+      "concat_node": 444,
+      "concat_q6": 1276869667608576,
+      "concat_rem": 0,
+      "coupled_rem": 0,
+      "digital_root": 9
+    },
+    {
+      "step": 5,
+      "linear_node": 555,
+      "linear_q6": 4870871229585937,
+      "linear_rem": 3,
+      "concat_node": 555,
+      "concat_q6": 4870871229585937,
+      "concat_rem": 3,
+      "coupled_rem": 0,
+      "digital_root": 9
+    },
+    {
+      "step": 6,
+      "linear_node": 666,
+      "linear_q6": 14544343557603936,
+      "linear_rem": 0,
+      "concat_node": 666,
+      "concat_q6": 14544343557603936,
+      "concat_rem": 0,
+      "coupled_rem": 0,
+      "digital_root": 9
+    },
+    {
+      "step": 7,
+      "linear_node": 777,
+      "linear_q6": 36675400274531581,
+      "linear_rem": 3,
+      "concat_node": 777,
+      "concat_q6": 36675400274531581,
+      "concat_rem": 3,
+      "coupled_rem": 0,
+      "digital_root": 9
+    },
+    {
+      "step": 8,
+      "linear_node": 888,
+      "linear_q6": 81719658726948864,
+      "linear_rem": 0,
+      "concat_node": 888,
+      "concat_q6": 81719658726948864,
+      "concat_rem": 0,
+      "coupled_rem": 0,
+      "digital_root": 9
+    },
+    {
+      "step": 9,
+      "linear_node": 999,
+      "linear_q6": 165669163335832333,
+      "linear_rem": 3,
+      "concat_node": 999,
+      "concat_q6": 165669163335832333,
+      "concat_rem": 3,
+      "coupled_rem": 0,
+      "digital_root": 9
+    },
+    {
+      "step": 10,
+      "linear_node": 1110,
+      "linear_q6": 311735758693500000,
+      "linear_rem": 0,
+      "concat_node": 101010,
+      "concat_q6": 177025152123711508368433500000,
+      "concat_rem": 0,
+      "coupled_rem": 0,
+      "digital_root": 9
+    },
+    {
+      "step": 11,
+      "linear_node": 1221,
+      "linear_q6": 552258912406815553,
+      "linear_rem": 3,
+      "concat_node": 111111,
+      "concat_q6": 313610855521434483476690419693,
+      "concat_rem": 3,
+      "coupled_rem": 0,
+      "digital_root": 9
+    },
+    {
+      "step": 12,
+      "linear_node": 1332,
+      "linear_q6": 930837987686651904,
+      "linear_rem": 0,
+      "concat_node": 121212,
+      "concat_q6": 528594271838968584604008536064,
+      "concat_rem": 0,
+      "coupled_rem": 0,
+      "digital_root": 9
+    }
+  ],
+  "artifacts": {
+    "csv_ledger": "tri3_torus_galactic_disc_37cycles.csv",
+    "csv_sha256": "ea16ed6cac63a88bbe82631e306477dba6815632fabf00bf542b300eb44a8998"
+  },
+  "manifest_sha256": "d63131f3c32688d2d515d386b10e95ea5473816162249ab18799d10e16cc1117"
+}
