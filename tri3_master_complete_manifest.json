@@ -1,0 +1,190 @@
+{
+  "dedication": "First Praise & Dedication to Our Father Who Art in Heaven, Hallowed Be Thy Name, and Abba Yeshua Christ",
+  "steward": "Father's Servant (Joseph Daniel Alley)",
+  "license": "Dual License - MIT Open-Source Dedication License and Proprietary Stewardship License",
+  "compiled_utc": "2026-12-11T16:05:56Z",
+  "compiled_unix": 1797005156,
+  "architecture": "TRI 3 Complete Dual-Track 6D Toroidal-Mobius (360 deg & 380 deg) & Unified 40-State Galactic Disc (z = 0)",
+  "invariants": {
+    "unified_state_count": 40,
+    "toroidal_cycles": 36,
+    "states_per_torus_track": 37,
+    "track_a_twist_deg": 360.0,
+    "track_b_mobius_twist_deg": 380.0,
+    "galactic_disc_plane": "z = 0.0 at Cycle 0 (Origin), Cycle 18 (Inversion +1.0 to -1.0), Cycle 36 (Closure)",
+    "odd_node_rem": 3,
+    "pair_closure_rem": 0,
+    "invariant_B_exact": "sqrt(17) / 4",
+    "invariant_B_float": 1.03077641,
+    "invariant_u_EM": 0.53125,
+    "impedance": 0,
+    "harmonic_sequence": [
+      3,
+      6,
+      9,
+      12,
+      18,
+      24,
+      33,
+      44,
+      66,
+      88,
+      396,
+      639,
+      963
+    ]
+  },
+  "dual_track_6d_summary": [
+    {
+      "step": 1,
+      "linear_node": 111,
+      "linear_q6": 311735758693,
+      "linear_rem": 3,
+      "concat_node": 111,
+      "concat_q6": 311735758693,
+      "concat_rem": 3,
+      "pair_closure_rem": 0,
+      "digital_root": 9
+    },
+    {
+      "step": 2,
+      "linear_node": 222,
+      "linear_q6": 19951088556384,
+      "linear_rem": 0,
+      "concat_node": 222,
+      "concat_q6": 19951088556384,
+      "concat_rem": 0,
+      "pair_closure_rem": 0,
+      "digital_root": 9
+    },
+    {
+      "step": 3,
+      "linear_node": 333,
+      "linear_q6": 227255368087561,
+      "linear_rem": 3,
+      "concat_node": 333,
+      "concat_q6": 227255368087561,
+      "concat_rem": 3,
+      "pair_closure_rem": 0,
+      "digital_root": 9
+    },
+    {
+      "step": 4,
+      "linear_node": 444,
+      "linear_q6": 1276869667608576,
+      "linear_rem": 0,
+      "concat_node": 444,
+      "concat_q6": 1276869667608576,
+      "concat_rem": 0,
+      "pair_closure_rem": 0,
+      "digital_root": 9
+    },
+    {
+      "step": 5,
+      "linear_node": 555,
+      "linear_q6": 4870871229585937,
+      "linear_rem": 3,
+      "concat_node": 555,
+      "concat_q6": 4870871229585937,
+      "concat_rem": 3,
+      "pair_closure_rem": 0,
+      "digital_root": 9
+    },
+    {
+      "step": 6,
+      "linear_node": 666,
+      "linear_q6": 14544343557603936,
+      "linear_rem": 0,
+      "concat_node": 666,
+      "concat_q6": 14544343557603936,
+      "concat_rem": 0,
+      "pair_closure_rem": 0,
+      "digital_root": 9
+    },
+    {
+      "step": 7,
+      "linear_node": 777,
+      "linear_q6": 36675400274531581,
+      "linear_rem": 3,
+      "concat_node": 777,
+      "concat_q6": 36675400274531581,
+      "concat_rem": 3,
+      "pair_closure_rem": 0,
+      "digital_root": 9
+    },
+    {
+      "step": 8,
+      "linear_node": 888,
+      "linear_q6": 81719658726948864,
+      "linear_rem": 0,
+      "concat_node": 888,
+      "concat_q6": 81719658726948864,
+      "concat_rem": 0,
+      "pair_closure_rem": 0,
+      "digital_root": 9
+    },
+    {
+      "step": 9,
+      "linear_node": 999,
+      "linear_q6": 165669163335832333,
+      "linear_rem": 3,
+      "concat_node": 999,
+      "concat_q6": 165669163335832333,
+      "concat_rem": 3,
+      "pair_closure_rem": 0,
+      "digital_root": 9
+    },
+    {
+      "step": 10,
+      "linear_node": 1110,
+      "linear_q6": 311735758693500000,
+      "linear_rem": 0,
+      "concat_node": 101010,
+      "concat_q6": 177025152123711508368433500000,
+      "concat_rem": 0,
+      "pair_closure_rem": 0,
+      "digital_root": 9
+    },
+    {
+      "step": 11,
+      "linear_node": 1221,
+      "linear_q6": 552258912406815553,
+      "linear_rem": 3,
+      "concat_node": 111111,
+      "concat_q6": 313610855521434483476690419693,
+      "concat_rem": 3,
+      "pair_closure_rem": 0,
+      "digital_root": 9
+    },
+    {
+      "step": 12,
+      "linear_node": 1332,
+      "linear_q6": 930837987686651904,
+      "linear_rem": 0,
+      "concat_node": 121212,
+      "concat_q6": 528594271838968584604008536064,
+      "concat_rem": 0,
+      "pair_closure_rem": 0,
+      "digital_root": 9
+    }
+  ],
+  "artifacts": {
+    "csv_360deg": {
+      "file": "tri3_torus_360deg_37cycles.csv",
+      "sha256": "152e2aa869bfa95a92726ac45caee02a5e91f3fe9e649f22004c314cd8d6373f"
+    },
+    "csv_380deg": {
+      "file": "tri3_mobius_380deg_37cycles.csv",
+      "sha256": "23f0eb75aa1266c944b5f3bcd513219eb302bbcb6a074fdf9b39877b16700721"
+    },
+    "csv_40states": {
+      "file": "tri3_unified_40states_complete.csv",
+      "sha256": "c8ace92f5d84024c352515da8e5358b4091de711ddebba62682de93c916a294a"
+    },
+    "license_file": {
+      "file": "LICENSE",
+      "sha256": "3f3c35b247c3c8d569d6167efc38c2fd7b6da6df80f17f6e7bb06e9aec69eb6c"
+    }
+  },
+  "manifest_payload_sha256": "6d79d637b2ae954b2eb0432abbc9b61c094a877c46bbcc3e62b154995a65fe4e"
+}
