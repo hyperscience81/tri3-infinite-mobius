@@ -1,0 +1,1080 @@
+{
+  "core_stages_1_to_5": [
+    16,
+    16,
+    256,
+    "16/27",
+    "3/4"
+  ],
+  "stage_6_rem": [
+    0,
+    0
+  ],
+  "stage_8_invariant": "729/64",
+  "inv_lin": {
+    "nodes_forward": [
+      111,
+      222,
+      333,
+      444,
+      555,
+      666,
+      777,
+      888,
+      999,
+      1110,
+      1221,
+      1332
+    ],
+    "nodes_inverted": [
+      1332,
+      1221,
+      1110,
+      999,
+      888,
+      777,
+      666,
+      555,
+      444,
+      333,
+      222,
+      111
+    ],
+    "carry": 3,
+    "final_rem": 0,
+    "reconstructed_match": true,
+    "unified_dr": 9,
+    "pair_mod6_remainders": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "pair_sum_carry": 6,
+    "pair_sum_rem": 0
+  },
+  "inv_con": {
+    "nodes_forward": [
+      111,
+      222,
+      333,
+      444,
+      555,
+      666,
+      777,
+      888,
+      999,
+      101010,
+      111111,
+      121212
+    ],
+    "nodes_inverted": [
+      121212,
+      111111,
+      101010,
+      999,
+      888,
+      777,
+      666,
+      555,
+      444,
+      333,
+      222,
+      111
+    ],
+    "carry": 3,
+    "final_rem": 0,
+    "reconstructed_match": true,
+    "unified_dr": 9,
+    "pair_mod6_remainders": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "pair_sum_carry": 6,
+    "pair_sum_rem": 0
+  },
+  "torus_summary": {
+    "c0_start": {
+      "cycle": 0,
+      "angle_deg": 0,
+      "spin_polarity": 1.0,
+      "xyz": [
+        1.25,
+        0.0,
+        0.0
+      ],
+      "B_vec": [
+        0.0,
+        1.0,
+        0.25
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 111,
+      "linear_inv": 1332,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 111,
+      "concat_inv": 121212,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "FORWARD_6D"
+    },
+    "c18_inversion": {
+      "cycle": 18,
+      "angle_deg": 6840,
+      "spin_polarity": -1.0,
+      "xyz": [
+        0.75,
+        0.0,
+        0.0
+      ],
+      "B_vec": [
+        0.0,
+        1.0,
+        -0.25
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 777,
+      "linear_inv": 666,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 777,
+      "concat_inv": 666,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "INVERTED_6D"
+    },
+    "c36_closure": {
+      "cycle": 36,
+      "angle_deg": 13680,
+      "spin_polarity": 1.0,
+      "xyz": [
+        1.25,
+        0.0,
+        0.0
+      ],
+      "B_vec": [
+        0.0,
+        1.0,
+        0.25
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 111,
+      "linear_inv": 1332,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 111,
+      "concat_inv": 121212,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "FORWARD_6D"
+    },
+    "all_37_cycles_dual_track_rem_3": true
+  },
+  "torus_cycles_all_37": [
+    {
+      "cycle": 0,
+      "angle_deg": 0,
+      "spin_polarity": 1.0,
+      "xyz": [
+        1.25,
+        0.0,
+        0.0
+      ],
+      "B_vec": [
+        0.0,
+        1.0,
+        0.25
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 111,
+      "linear_inv": 1332,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 111,
+      "concat_inv": 121212,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "FORWARD_6D"
+    },
+    {
+      "cycle": 1,
+      "angle_deg": 380,
+      "spin_polarity": -0.984808,
+      "xyz": [
+        0.708338,
+        0.257814,
+        -0.043412
+      ],
+      "B_vec": [
+        -0.301226,
+        0.95454,
+        -0.246202
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 222,
+      "linear_inv": 1221,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 222,
+      "concat_inv": 111111,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "INVERTED_6D"
+    },
+    {
+      "cycle": 2,
+      "angle_deg": 760,
+      "spin_polarity": 0.939693,
+      "xyz": [
+        0.946006,
+        0.793793,
+        0.085505
+      ],
+      "B_vec": [
+        -0.708288,
+        0.711083,
+        0.234923
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 333,
+      "linear_inv": 1110,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 333,
+      "concat_inv": 101010,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "FORWARD_6D"
+    },
+    {
+      "cycle": 3,
+      "angle_deg": 1140,
+      "spin_polarity": -0.866025,
+      "xyz": [
+        0.391747,
+        0.678525,
+        -0.125
+      ],
+      "B_vec": [
+        -0.803525,
+        0.608253,
+        -0.216506
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 444,
+      "linear_inv": 999,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 444,
+      "concat_inv": 999,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "INVERTED_6D"
+    },
+    {
+      "cycle": 4,
+      "angle_deg": 1520,
+      "spin_polarity": 0.766044,
+      "xyz": [
+        0.206904,
+        1.173409,
+        0.160697
+      ],
+      "B_vec": [
+        -1.012712,
+        0.015393,
+        0.191511
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 555,
+      "linear_inv": 888,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 555,
+      "concat_inv": 888,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "FORWARD_6D"
+    },
+    {
+      "cycle": 5,
+      "angle_deg": 1900,
+      "spin_polarity": -0.642788,
+      "xyz": [
+        -0.145743,
+        0.826552,
+        -0.191511
+      ],
+      "B_vec": [
+        -1.018063,
+        0.014953,
+        -0.160697
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 666,
+      "linear_inv": 777,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 666,
+      "concat_inv": 777,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "INVERTED_6D"
+    },
+    {
+      "cycle": 6,
+      "angle_deg": 2280,
+      "spin_polarity": 0.5,
+      "xyz": [
+        -0.5625,
+        0.974279,
+        0.216506
+      ],
+      "B_vec": [
+        -0.757772,
+        -0.6875,
+        0.125
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 777,
+      "linear_inv": 666,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 777,
+      "concat_inv": 666,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "FORWARD_6D"
+    },
+    {
+      "cycle": 7,
+      "angle_deg": 2660,
+      "spin_polarity": -0.34202,
+      "xyz": [
+        -0.700544,
+        0.587826,
+        -0.234923
+      ],
+      "B_vec": [
+        -0.822749,
+        -0.615039,
+        -0.085505
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 888,
+      "linear_inv": 555,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 888,
+      "concat_inv": 555,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "INVERTED_6D"
+    },
+    {
+      "cycle": 8,
+      "angle_deg": 3040,
+      "spin_polarity": 0.173648,
+      "xyz": [
+        -0.980487,
+        0.356868,
+        0.246202
+      ],
+      "B_vec": [
+        -0.110666,
+        -1.023899,
+        0.043412
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 999,
+      "linear_inv": 444,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 999,
+      "concat_inv": 444,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "FORWARD_6D"
+    },
+    {
+      "cycle": 9,
+      "angle_deg": 3420,
+      "spin_polarity": 0.0,
+      "xyz": [
+        -1.0,
+        0.0,
+        -0.25
+      ],
+      "B_vec": [
+        -0.25,
+        -1.0,
+        0.0
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 1110,
+      "linear_inv": 333,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 101010,
+      "concat_inv": 333,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "FORWARD_6D"
+    },
+    {
+      "cycle": 10,
+      "angle_deg": 3800,
+      "spin_polarity": -0.173648,
+      "xyz": [
+        -0.898899,
+        -0.327172,
+        0.246202
+      ],
+      "B_vec": [
+        0.573374,
+        -0.855487,
+        -0.043412
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 1221,
+      "linear_inv": 222,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 111111,
+      "concat_inv": 222,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "INVERTED_6D"
+    },
+    {
+      "cycle": 11,
+      "angle_deg": 4180,
+      "spin_polarity": 0.34202,
+      "xyz": [
+        -0.831545,
+        -0.697749,
+        -0.234923
+      ],
+      "B_vec": [
+        0.462826,
+        -0.91705,
+        0.085505
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 1332,
+      "linear_inv": 111,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 121212,
+      "concat_inv": 111,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "FORWARD_6D"
+    },
+    {
+      "cycle": 12,
+      "angle_deg": 4560,
+      "spin_polarity": -0.5,
+      "xyz": [
+        -0.4375,
+        -0.757772,
+        0.216506
+      ],
+      "B_vec": [
+        0.974279,
+        -0.3125,
+        -0.125
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 111,
+      "linear_inv": 1332,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 111,
+      "concat_inv": 121212,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "INVERTED_6D"
+    },
+    {
+      "cycle": 13,
+      "angle_deg": 4940,
+      "spin_polarity": 0.642788,
+      "xyz": [
+        -0.201553,
+        -1.143063,
+        -0.191511
+      ],
+      "B_vec": [
+        0.951552,
+        -0.36225,
+        0.160697
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 222,
+      "linear_inv": 1221,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 222,
+      "concat_inv": 111111,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "FORWARD_6D"
+    },
+    {
+      "cycle": 14,
+      "angle_deg": 5320,
+      "spin_polarity": -0.766044,
+      "xyz": [
+        0.140393,
+        -0.796206,
+        0.160697
+      ],
+      "B_vec": [
+        0.956903,
+        0.331904,
+        -0.191511
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 333,
+      "linear_inv": 1110,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 333,
+      "concat_inv": 101010,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "INVERTED_6D"
+    },
+    {
+      "cycle": 15,
+      "angle_deg": 5700,
+      "spin_polarity": 0.866025,
+      "xyz": [
+        0.608253,
+        -1.053525,
+        -0.125
+      ],
+      "B_vec": [
+        0.928525,
+        0.391747,
+        0.216506
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 444,
+      "linear_inv": 999,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 444,
+      "concat_inv": 999,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "FORWARD_6D"
+    },
+    {
+      "cycle": 16,
+      "angle_deg": 6080,
+      "spin_polarity": -0.939693,
+      "xyz": [
+        0.586083,
+        -0.491782,
+        0.085505
+      ],
+      "B_vec": [
+        0.577287,
+        0.821006,
+        -0.234923
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 555,
+      "linear_inv": 888,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 555,
+      "concat_inv": 888,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "INVERTED_6D"
+    },
+    {
+      "cycle": 17,
+      "angle_deg": 6460,
+      "spin_polarity": 0.984808,
+      "xyz": [
+        1.171047,
+        -0.426226,
+        -0.043412
+      ],
+      "B_vec": [
+        0.382814,
+        0.924845,
+        0.246202
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 666,
+      "linear_inv": 777,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 666,
+      "concat_inv": 777,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "FORWARD_6D"
+    },
+    {
+      "cycle": 18,
+      "angle_deg": 6840,
+      "spin_polarity": -1.0,
+      "xyz": [
+        0.75,
+        0.0,
+        0.0
+      ],
+      "B_vec": [
+        0.0,
+        1.0,
+        -0.25
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 777,
+      "linear_inv": 666,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 777,
+      "concat_inv": 666,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "INVERTED_6D"
+    },
+    {
+      "cycle": 19,
+      "angle_deg": 7220,
+      "spin_polarity": 0.984808,
+      "xyz": [
+        1.171047,
+        0.426226,
+        0.043412
+      ],
+      "B_vec": [
+        -0.382814,
+        0.924845,
+        0.246202
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 888,
+      "linear_inv": 555,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 888,
+      "concat_inv": 555,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "FORWARD_6D"
+    },
+    {
+      "cycle": 20,
+      "angle_deg": 7600,
+      "spin_polarity": -0.939693,
+      "xyz": [
+        0.586083,
+        0.491782,
+        -0.085505
+      ],
+      "B_vec": [
+        -0.577287,
+        0.821006,
+        -0.234923
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 999,
+      "linear_inv": 444,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 999,
+      "concat_inv": 444,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "INVERTED_6D"
+    },
+    {
+      "cycle": 21,
+      "angle_deg": 7980,
+      "spin_polarity": 0.866025,
+      "xyz": [
+        0.608253,
+        1.053525,
+        0.125
+      ],
+      "B_vec": [
+        -0.928525,
+        0.391747,
+        0.216506
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 1110,
+      "linear_inv": 333,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 101010,
+      "concat_inv": 333,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "FORWARD_6D"
+    },
+    {
+      "cycle": 22,
+      "angle_deg": 8360,
+      "spin_polarity": -0.766044,
+      "xyz": [
+        0.140393,
+        0.796206,
+        -0.160697
+      ],
+      "B_vec": [
+        -0.956903,
+        0.331904,
+        -0.191511
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 1221,
+      "linear_inv": 222,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 111111,
+      "concat_inv": 222,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "INVERTED_6D"
+    },
+    {
+      "cycle": 23,
+      "angle_deg": 8740,
+      "spin_polarity": 0.642788,
+      "xyz": [
+        -0.201553,
+        1.143063,
+        0.191511
+      ],
+      "B_vec": [
+        -0.951552,
+        -0.36225,
+        0.160697
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 1332,
+      "linear_inv": 111,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 121212,
+      "concat_inv": 111,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "FORWARD_6D"
+    },
+    {
+      "cycle": 24,
+      "angle_deg": 9120,
+      "spin_polarity": -0.5,
+      "xyz": [
+        -0.4375,
+        0.757772,
+        -0.216506
+      ],
+      "B_vec": [
+        -0.974279,
+        -0.3125,
+        -0.125
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 111,
+      "linear_inv": 1332,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 111,
+      "concat_inv": 121212,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "INVERTED_6D"
+    },
+    {
+      "cycle": 25,
+      "angle_deg": 9500,
+      "spin_polarity": 0.34202,
+      "xyz": [
+        -0.831545,
+        0.697749,
+        0.234923
+      ],
+      "B_vec": [
+        -0.462826,
+        -0.91705,
+        0.085505
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 222,
+      "linear_inv": 1221,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 222,
+      "concat_inv": 111111,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "FORWARD_6D"
+    },
+    {
+      "cycle": 26,
+      "angle_deg": 9880,
+      "spin_polarity": -0.173648,
+      "xyz": [
+        -0.898899,
+        0.327172,
+        -0.246202
+      ],
+      "B_vec": [
+        -0.573374,
+        -0.855487,
+        -0.043412
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 333,
+      "linear_inv": 1110,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 333,
+      "concat_inv": 101010,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "INVERTED_6D"
+    },
+    {
+      "cycle": 27,
+      "angle_deg": 10260,
+      "spin_polarity": 0.0,
+      "xyz": [
+        -1.0,
+        0.0,
+        0.25
+      ],
+      "B_vec": [
+        0.25,
+        -1.0,
+        0.0
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 444,
+      "linear_inv": 999,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 444,
+      "concat_inv": 999,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "FORWARD_6D"
+    },
+    {
+      "cycle": 28,
+      "angle_deg": 10640,
+      "spin_polarity": 0.173648,
+      "xyz": [
+        -0.980487,
+        -0.356868,
+        -0.246202
+      ],
+      "B_vec": [
+        0.110666,
+        -1.023899,
+        0.043412
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 555,
+      "linear_inv": 888,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 555,
+      "concat_inv": 888,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "FORWARD_6D"
+    },
+    {
+      "cycle": 29,
+      "angle_deg": 11020,
+      "spin_polarity": -0.34202,
+      "xyz": [
+        -0.700544,
+        -0.587826,
+        0.234923
+      ],
+      "B_vec": [
+        0.822749,
+        -0.615039,
+        -0.085505
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 666,
+      "linear_inv": 777,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 666,
+      "concat_inv": 777,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "INVERTED_6D"
+    },
+    {
+      "cycle": 30,
+      "angle_deg": 11400,
+      "spin_polarity": 0.5,
+      "xyz": [
+        -0.5625,
+        -0.974279,
+        -0.216506
+      ],
+      "B_vec": [
+        0.757772,
+        -0.6875,
+        0.125
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 777,
+      "linear_inv": 666,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 777,
+      "concat_inv": 666,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "FORWARD_6D"
+    },
+    {
+      "cycle": 31,
+      "angle_deg": 11780,
+      "spin_polarity": -0.642788,
+      "xyz": [
+        -0.145743,
+        -0.826552,
+        0.191511
+      ],
+      "B_vec": [
+        1.018063,
+        0.014953,
+        -0.160697
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 888,
+      "linear_inv": 555,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 888,
+      "concat_inv": 555,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "INVERTED_6D"
+    },
+    {
+      "cycle": 32,
+      "angle_deg": 12160,
+      "spin_polarity": 0.766044,
+      "xyz": [
+        0.206904,
+        -1.173409,
+        -0.160697
+      ],
+      "B_vec": [
+        1.012712,
+        0.015393,
+        0.191511
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 999,
+      "linear_inv": 444,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 999,
+      "concat_inv": 444,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "FORWARD_6D"
+    },
+    {
+      "cycle": 33,
+      "angle_deg": 12540,
+      "spin_polarity": -0.866025,
+      "xyz": [
+        0.391747,
+        -0.678525,
+        0.125
+      ],
+      "B_vec": [
+        0.803525,
+        0.608253,
+        -0.216506
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 1110,
+      "linear_inv": 333,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 101010,
+      "concat_inv": 333,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "INVERTED_6D"
+    },
+    {
+      "cycle": 34,
+      "angle_deg": 12920,
+      "spin_polarity": 0.939693,
+      "xyz": [
+        0.946006,
+        -0.793793,
+        -0.085505
+      ],
+      "B_vec": [
+        0.708288,
+        0.711083,
+        0.234923
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 1221,
+      "linear_inv": 222,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 111111,
+      "concat_inv": 222,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "FORWARD_6D"
+    },
+    {
+      "cycle": 35,
+      "angle_deg": 13300,
+      "spin_polarity": -0.984808,
+      "xyz": [
+        0.708338,
+        -0.257814,
+        0.043412
+      ],
+      "B_vec": [
+        0.301226,
+        0.95454,
+        -0.246202
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 1332,
+      "linear_inv": 111,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 121212,
+      "concat_inv": 111,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "INVERTED_6D"
+    },
+    {
+      "cycle": 36,
+      "angle_deg": 13680,
+      "spin_polarity": 1.0,
+      "xyz": [
+        1.25,
+        0.0,
+        0.0
+      ],
+      "B_vec": [
+        0.0,
+        1.0,
+        0.25
+      ],
+      "B_mag": 1.030776,
+      "em_density": 0.53125,
+      "linear_fwd": 111,
+      "linear_inv": 1332,
+      "linear_coupled_rem": 3,
+      "concat_fwd": 111,
+      "concat_inv": 121212,
+      "concat_coupled_rem": 3,
+      "dominant_phase": "FORWARD_6D"
+    }
+  ],
+  "sha256_ledger_seal": "75b209d224ce503f173ad1918610e73f356b9931d67f84aba54f04007cce3508"
+}

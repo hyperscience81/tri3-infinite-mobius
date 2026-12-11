@@ -1,0 +1,594 @@
+{
+  "core_stages_1_to_5": [
+    16,
+    16,
+    256,
+    "16/27",
+    "3/4"
+  ],
+  "stage_6_rem": [
+    0,
+    0
+  ],
+  "stage_8_invariant": "729/64",
+  "total_multidim_passes": 380,
+  "tiers_N4_to_N192_with_6d_inversion": {
+    "N4": {
+      "blocks_m": 1,
+      "hex_gap": 8.0,
+      "carry_all_dims": 1,
+      "rem_all_dims": 0,
+      "dr_all_dims": 9,
+      "linear_div_111": "4/4",
+      "concat_div_111": "4/4",
+      "d24_linear_digits": 64,
+      "d24_concat_digits": 64,
+      "six_d_inversion_linear": {
+        "node_count": 4,
+        "forward_range": [
+          111,
+          444
+        ],
+        "inverted_range": [
+          444,
+          111
+        ],
+        "inverted_carry_and_rem": [
+          1,
+          0
+        ],
+        "mirror_pair_constant_rem": 3,
+        "mirror_pair_total_carry": 2,
+        "mirror_pair_final_rem": 0,
+        "unified_digital_root": 9,
+        "exact_6d_inversion_lock": true
+      },
+      "six_d_inversion_concat": {
+        "node_count": 4,
+        "forward_range": [
+          111,
+          444
+        ],
+        "inverted_range": [
+          444,
+          111
+        ],
+        "inverted_carry_and_rem": [
+          1,
+          0
+        ],
+        "mirror_pair_constant_rem": 3,
+        "mirror_pair_total_carry": 2,
+        "mirror_pair_final_rem": 0,
+        "unified_digital_root": 9,
+        "exact_6d_inversion_lock": true
+      }
+    },
+    "N8": {
+      "blocks_m": 2,
+      "hex_gap": 6.0,
+      "carry_all_dims": 2,
+      "rem_all_dims": 0,
+      "dr_all_dims": 9,
+      "linear_div_111": "8/8",
+      "concat_div_111": "8/8",
+      "d24_linear_digits": 71,
+      "d24_concat_digits": 71,
+      "six_d_inversion_linear": {
+        "node_count": 8,
+        "forward_range": [
+          111,
+          888
+        ],
+        "inverted_range": [
+          888,
+          111
+        ],
+        "inverted_carry_and_rem": [
+          2,
+          0
+        ],
+        "mirror_pair_constant_rem": 3,
+        "mirror_pair_total_carry": 4,
+        "mirror_pair_final_rem": 0,
+        "unified_digital_root": 9,
+        "exact_6d_inversion_lock": true
+      },
+      "six_d_inversion_concat": {
+        "node_count": 8,
+        "forward_range": [
+          111,
+          888
+        ],
+        "inverted_range": [
+          888,
+          111
+        ],
+        "inverted_carry_and_rem": [
+          2,
+          0
+        ],
+        "mirror_pair_constant_rem": 3,
+        "mirror_pair_total_carry": 4,
+        "mirror_pair_final_rem": 0,
+        "unified_digital_root": 9,
+        "exact_6d_inversion_lock": true
+      }
+    },
+    "N12": {
+      "blocks_m": 3,
+      "hex_gap": 3.267949,
+      "carry_all_dims": 3,
+      "rem_all_dims": 0,
+      "dr_all_dims": 9,
+      "linear_div_111": "12/12",
+      "concat_div_111": "12/12",
+      "d24_linear_digits": 76,
+      "d24_concat_digits": 123,
+      "six_d_inversion_linear": {
+        "node_count": 12,
+        "forward_range": [
+          111,
+          1332
+        ],
+        "inverted_range": [
+          1332,
+          111
+        ],
+        "inverted_carry_and_rem": [
+          3,
+          0
+        ],
+        "mirror_pair_constant_rem": 3,
+        "mirror_pair_total_carry": 6,
+        "mirror_pair_final_rem": 0,
+        "unified_digital_root": 9,
+        "exact_6d_inversion_lock": true
+      },
+      "six_d_inversion_concat": {
+        "node_count": 12,
+        "forward_range": [
+          111,
+          121212
+        ],
+        "inverted_range": [
+          121212,
+          111
+        ],
+        "inverted_carry_and_rem": [
+          3,
+          0
+        ],
+        "mirror_pair_constant_rem": 3,
+        "mirror_pair_total_carry": 6,
+        "mirror_pair_final_rem": 0,
+        "unified_digital_root": 9,
+        "exact_6d_inversion_lock": true
+      }
+    },
+    "N24": {
+      "blocks_m": 6,
+      "hex_gap": 0.921884,
+      "carry_all_dims": 6,
+      "rem_all_dims": 0,
+      "dr_all_dims": 9,
+      "linear_div_111": "24/24",
+      "concat_div_111": "24/24",
+      "d24_linear_digits": 83,
+      "d24_concat_digits": 130,
+      "six_d_inversion_linear": {
+        "node_count": 24,
+        "forward_range": [
+          111,
+          2664
+        ],
+        "inverted_range": [
+          2664,
+          111
+        ],
+        "inverted_carry_and_rem": [
+          6,
+          0
+        ],
+        "mirror_pair_constant_rem": 3,
+        "mirror_pair_total_carry": 12,
+        "mirror_pair_final_rem": 0,
+        "unified_digital_root": 9,
+        "exact_6d_inversion_lock": true
+      },
+      "six_d_inversion_concat": {
+        "node_count": 24,
+        "forward_range": [
+          111,
+          242424
+        ],
+        "inverted_range": [
+          242424,
+          111
+        ],
+        "inverted_carry_and_rem": [
+          6,
+          0
+        ],
+        "mirror_pair_constant_rem": 3,
+        "mirror_pair_total_carry": 12,
+        "mirror_pair_final_rem": 0,
+        "unified_digital_root": 9,
+        "exact_6d_inversion_lock": true
+      }
+    },
+    "N36": {
+      "blocks_m": 9,
+      "hex_gap": 0.418948,
+      "carry_all_dims": 9,
+      "rem_all_dims": 0,
+      "dr_all_dims": 9,
+      "linear_div_111": "36/36",
+      "concat_div_111": "36/36",
+      "d24_linear_digits": 87,
+      "d24_concat_digits": 134,
+      "six_d_inversion_linear": {
+        "node_count": 36,
+        "forward_range": [
+          111,
+          3996
+        ],
+        "inverted_range": [
+          3996,
+          111
+        ],
+        "inverted_carry_and_rem": [
+          9,
+          0
+        ],
+        "mirror_pair_constant_rem": 3,
+        "mirror_pair_total_carry": 18,
+        "mirror_pair_final_rem": 0,
+        "unified_digital_root": 9,
+        "exact_6d_inversion_lock": true
+      },
+      "six_d_inversion_concat": {
+        "node_count": 36,
+        "forward_range": [
+          111,
+          363636
+        ],
+        "inverted_range": [
+          363636,
+          111
+        ],
+        "inverted_carry_and_rem": [
+          9,
+          0
+        ],
+        "mirror_pair_constant_rem": 3,
+        "mirror_pair_total_carry": 18,
+        "mirror_pair_final_rem": 0,
+        "unified_digital_root": 9,
+        "exact_6d_inversion_lock": true
+      }
+    },
+    "N48": {
+      "blocks_m": 12,
+      "hex_gap": 0.2375,
+      "carry_all_dims": 12,
+      "rem_all_dims": 0,
+      "dr_all_dims": 9,
+      "linear_div_111": "48/48",
+      "concat_div_111": "48/48",
+      "d24_linear_digits": 90,
+      "d24_concat_digits": 137,
+      "six_d_inversion_linear": {
+        "node_count": 48,
+        "forward_range": [
+          111,
+          5328
+        ],
+        "inverted_range": [
+          5328,
+          111
+        ],
+        "inverted_carry_and_rem": [
+          12,
+          0
+        ],
+        "mirror_pair_constant_rem": 3,
+        "mirror_pair_total_carry": 24,
+        "mirror_pair_final_rem": 0,
+        "unified_digital_root": 9,
+        "exact_6d_inversion_lock": true
+      },
+      "six_d_inversion_concat": {
+        "node_count": 48,
+        "forward_range": [
+          111,
+          484848
+        ],
+        "inverted_range": [
+          484848,
+          111
+        ],
+        "inverted_carry_and_rem": [
+          12,
+          0
+        ],
+        "mirror_pair_constant_rem": 3,
+        "mirror_pair_total_carry": 24,
+        "mirror_pair_final_rem": 0,
+        "unified_digital_root": 9,
+        "exact_6d_inversion_lock": true
+      }
+    },
+    "N96": {
+      "blocks_m": 24,
+      "hex_gap": 0.059822,
+      "carry_all_dims": 24,
+      "rem_all_dims": 0,
+      "dr_all_dims": 9,
+      "linear_div_111": "96/96",
+      "concat_div_111": "96/96",
+      "d24_linear_digits": 98,
+      "d24_concat_digits": 145,
+      "six_d_inversion_linear": {
+        "node_count": 96,
+        "forward_range": [
+          111,
+          10656
+        ],
+        "inverted_range": [
+          10656,
+          111
+        ],
+        "inverted_carry_and_rem": [
+          24,
+          0
+        ],
+        "mirror_pair_constant_rem": 3,
+        "mirror_pair_total_carry": 48,
+        "mirror_pair_final_rem": 0,
+        "unified_digital_root": 9,
+        "exact_6d_inversion_lock": true
+      },
+      "six_d_inversion_concat": {
+        "node_count": 96,
+        "forward_range": [
+          111,
+          969696
+        ],
+        "inverted_range": [
+          969696,
+          111
+        ],
+        "inverted_carry_and_rem": [
+          24,
+          0
+        ],
+        "mirror_pair_constant_rem": 3,
+        "mirror_pair_total_carry": 48,
+        "mirror_pair_final_rem": 0,
+        "unified_digital_root": 9,
+        "exact_6d_inversion_lock": true
+      }
+    },
+    "N100": {
+      "blocks_m": 25,
+      "hex_gap": 0.055143,
+      "carry_all_dims": 25,
+      "rem_all_dims": 0,
+      "dr_all_dims": 9,
+      "linear_div_111": "100/100",
+      "concat_div_111": "99/100",
+      "d24_linear_digits": 98,
+      "d24_concat_digits": 193,
+      "six_d_inversion_linear": {
+        "node_count": 100,
+        "forward_range": [
+          111,
+          11100
+        ],
+        "inverted_range": [
+          11100,
+          111
+        ],
+        "inverted_carry_and_rem": [
+          25,
+          0
+        ],
+        "mirror_pair_constant_rem": 3,
+        "mirror_pair_total_carry": 50,
+        "mirror_pair_final_rem": 0,
+        "unified_digital_root": 9,
+        "exact_6d_inversion_lock": true
+      },
+      "six_d_inversion_concat": {
+        "node_count": 100,
+        "forward_range": [
+          111,
+          100100100
+        ],
+        "inverted_range": [
+          100100100,
+          111
+        ],
+        "inverted_carry_and_rem": [
+          25,
+          0
+        ],
+        "mirror_pair_constant_rem": 3,
+        "mirror_pair_total_carry": 50,
+        "mirror_pair_final_rem": 0,
+        "unified_digital_root": 9,
+        "exact_6d_inversion_lock": true
+      }
+    },
+    "N144": {
+      "blocks_m": 36,
+      "hex_gap": 0.026624,
+      "carry_all_dims": 36,
+      "rem_all_dims": 0,
+      "dr_all_dims": 9,
+      "linear_div_111": "144/144",
+      "concat_div_111": "100/144",
+      "d24_linear_digits": 102,
+      "d24_concat_digits": 197,
+      "six_d_inversion_linear": {
+        "node_count": 144,
+        "forward_range": [
+          111,
+          15984
+        ],
+        "inverted_range": [
+          15984,
+          111
+        ],
+        "inverted_carry_and_rem": [
+          36,
+          0
+        ],
+        "mirror_pair_constant_rem": 3,
+        "mirror_pair_total_carry": 72,
+        "mirror_pair_final_rem": 0,
+        "unified_digital_root": 9,
+        "exact_6d_inversion_lock": true
+      },
+      "six_d_inversion_concat": {
+        "node_count": 144,
+        "forward_range": [
+          111,
+          144144144
+        ],
+        "inverted_range": [
+          144144144,
+          111
+        ],
+        "inverted_carry_and_rem": [
+          36,
+          0
+        ],
+        "mirror_pair_constant_rem": 3,
+        "mirror_pair_total_carry": 72,
+        "mirror_pair_final_rem": 0,
+        "unified_digital_root": 9,
+        "exact_6d_inversion_lock": true
+      }
+    },
+    "N192": {
+      "blocks_m": 48,
+      "hex_gap": 0.014984,
+      "carry_all_dims": 48,
+      "rem_all_dims": 0,
+      "dr_all_dims": 9,
+      "linear_div_111": "192/192",
+      "concat_div_111": "102/192",
+      "d24_linear_digits": 105,
+      "d24_concat_digits": 200,
+      "six_d_inversion_linear": {
+        "node_count": 192,
+        "forward_range": [
+          111,
+          21312
+        ],
+        "inverted_range": [
+          21312,
+          111
+        ],
+        "inverted_carry_and_rem": [
+          48,
+          0
+        ],
+        "mirror_pair_constant_rem": 3,
+        "mirror_pair_total_carry": 96,
+        "mirror_pair_final_rem": 0,
+        "unified_digital_root": 9,
+        "exact_6d_inversion_lock": true
+      },
+      "six_d_inversion_concat": {
+        "node_count": 192,
+        "forward_range": [
+          111,
+          192192192
+        ],
+        "inverted_range": [
+          192192192,
+          111
+        ],
+        "inverted_carry_and_rem": [
+          48,
+          0
+        ],
+        "mirror_pair_constant_rem": 3,
+        "mirror_pair_total_carry": 96,
+        "mirror_pair_final_rem": 0,
+        "unified_digital_root": 9,
+        "exact_6d_inversion_lock": true
+      }
+    }
+  },
+  "toroidal_mobius_lock": {
+    "cycle_0_start": {
+      "cycle": 0,
+      "angle_deg": 0,
+      "spin_polarity": 1.0,
+      "xyz": [
+        1.25,
+        0.0,
+        0.0
+      ],
+      "B_field_vec": [
+        0.0,
+        1.0,
+        0.25
+      ],
+      "B_field_mag": 1.030776,
+      "em_energy_density": 0.53125,
+      "forward_node": 111,
+      "inverted_mirror_node": 1332,
+      "coupled_mod6_rem_sum": 3,
+      "light_color_dr": 9
+    },
+    "cycle_18_spin_and_6d_inversion": {
+      "cycle": 18,
+      "angle_deg": 6840,
+      "spin_polarity": -1.0,
+      "xyz": [
+        0.75,
+        0.0,
+        0.0
+      ],
+      "B_field_vec": [
+        0.0,
+        1.0,
+        -0.25
+      ],
+      "B_field_mag": 1.030776,
+      "em_energy_density": 0.53125,
+      "forward_node": 777,
+      "inverted_mirror_node": 666,
+      "coupled_mod6_rem_sum": 3,
+      "light_color_dr": 9
+    },
+    "cycle_36_full_closure": {
+      "cycle": 36,
+      "angle_deg": 13680,
+      "spin_polarity": 1.0,
+      "xyz": [
+        1.25,
+        0.0,
+        0.0
+      ],
+      "B_field_vec": [
+        0.0,
+        1.0,
+        0.25
+      ],
+      "B_field_mag": 1.030776,
+      "em_energy_density": 0.53125,
+      "forward_node": 111,
+      "inverted_mirror_node": 1332,
+      "coupled_mod6_rem_sum": 3,
+      "light_color_dr": 9
+    },
+    "all_37_states_coupled_rem_3": true
+  },
+  "STATUS": "ALL STAGES, TIERS N4-N192, 6D INVERSION & TOROIDAL-MOBIUS LOCKED"
+}

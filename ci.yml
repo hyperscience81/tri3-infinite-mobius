@@ -1,0 +1,26 @@
+name: TRI 3 Unified Verification CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  verify-invariants:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run Full Unittest Verification Suite (380 Passes + 6D Inversion + 36-Cycle Torus)
+        run: python3 -m unittest test_tri3_full_suite.py -v
+
+      - name: Execute Master Release & Verify SHA-256 Seal
+        run: python3 tri3_dual_track_6d_torus_sealed.py
